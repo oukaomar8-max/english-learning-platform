@@ -7,8 +7,7 @@ export default function Header({ copy, language, onLanguageChange, showBack, onB
       <div className="site-brand">
         <BrandMark />
         <span className="brand-copy">
-          <strong>{copy.title}</strong>
-          <span>{copy.brandSubtitle}</span>
+          <strong>Learn English with us</strong>
         </span>
       </div>
       <div className="header-actions">

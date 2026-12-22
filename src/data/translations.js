@@ -1,7 +1,6 @@
 const translations = {
   en: {
     title: 'Restaurant Complaints',
-    brandSubtitle: 'English Practice',
     level: 'A2 Advanced',
     unit: 'Unit 4',
     description: 'Practise useful English for handling common situations at a restaurant.',
@@ -19,7 +18,6 @@ const translations = {
   },
   fr: {
     title: 'Réclamations au restaurant',
-    brandSubtitle: 'Pratique de l’anglais',
     level: 'A2 avancé',
     unit: 'Unité 4',
     description: 'Pratiquez l’anglais utile pour gérer les situations courantes au restaurant.',
